@@ -1,6 +1,7 @@
 const express = require("express");
 const units = require("./units");
 const app = express();
+const port = 4109;
 
 app.get("/v1/convert", (req, res) => {
   //gets queries for from, to and value from the url
@@ -109,6 +110,6 @@ app.get("/v1/help", (_, res) => {
   res.json({ result: unitNames });
 });
 
-app.listen(process.env.PORT, function () {
-  console.log("ConvertNGO api is running...");
+app.listen(port, function () {
+  console.log(`ConvertNGO api is running on port ${port}`);
 });
