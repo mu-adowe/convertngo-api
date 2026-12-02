@@ -18,6 +18,11 @@ a unit conversion app designed as a RESTful API
    cd convertngo-api
    ```
 
+3. Run this command to fix package issues:
+   ```bash
+   npm audit fix
+   ```
+
 3. Install the dependencies:
    ```bash
    npm install
